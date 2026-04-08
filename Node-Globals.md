@@ -21,8 +21,26 @@ let hello = "Hello World fomr Node.js";
 let justNode = hello.slide(17);
 console.log('Who let the ${justNode} out?');
 ```
-
 ## Using the Require Function
+So imagine for one moment that you need to parse some path values. With node we can use the path module. To 
+import the path module. this is tipically done at the top of the file
+```js
+const path = require("path");
+cossole.log(__dirname);
+
+/*The Global Variable will display all the path with the file name*/
+console.log(__filename);
+
+/*To pull out the the file name we use the function basename from the path module*/
+console.log('The file name is ${path.basename(_filename)}');
+```
+
+Finally lets take a look to see what else is available in in global writing the following loop inside the global object:
+```js
+for(let key in global){
+ console.log(key);
+}
+```
 
 ## Handling argument variables with process.argv
 
